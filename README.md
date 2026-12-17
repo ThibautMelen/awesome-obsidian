@@ -356,5 +356,6 @@ Resources for building your own Obsidian plugins, themes, and scripts.
 * **[Obsidian Forum](https://forum.obsidian.md/)** `🌐` — Official discussion board for bug reports, feature requests, custom CSS help, and showcase workflows.
 * **[Official Obsidian Discord](https://obsidian.md/community)** `🌐` — Active real-time community with dedicated channels for `#plugin-dev`, `#appearance`, `#academia`, and `#dataview`.
 * **[r/ObsidianMD](https://www.reddit.com/r/ObsidianMD/)** — Active Reddit community sharing vault setups, plugin discoveries, and troubleshooting tips.
+* [**Obsidian Second Brain Manual**](https://wetwarelabs.io/learn/obsidian/second-brain/2027) — Free 14-chapter manual on running a vault as a team's shared record that staff and AI agents both read and write, covering structure, search, sync, team access and safeguards.
 * **[Obsidian Stats](https://www.obsidianstats.com/)** — Searchable analytics directory tracking new plugins, download trends, themes, and release updates.
 * [**YouTube notes to Obsidian**](https://videonotes.dev/youtube-notes-to-obsidian) — Illustrated guide to capturing timestamped YouTube notes with Video Notes, copying Markdown, and pasting it into an Obsidian vault.
