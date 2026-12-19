@@ -163,7 +163,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Workspaces Plus](https://github.com/nothingislost/obsidian-workspaces-plus)** — Quickly switch between saved window and pane layouts from the status bar.
 * **[Home Tab](https://github.com/olrenso/obsidian-home-tab)** — Replaces blank new tabs with a browser-style search bar and recent/pinned files.
 * **[MAKE.md](https://github.com/Make-md/makemd)** — Reimagines Obsidian with Notion-like spaces, flow blocks, and visual navigation.
-*  **[Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar)** — Attach customizable toolbars to individual notes, folders, or the whole vault, with buttons that run commands, open links, or insert text. Works on mobile.
+* **[Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar)** — Attach customizable toolbars to individual notes, folders, or the whole vault, with buttons that run commands, open links, or insert text. Works on mobile.
 * **[Notebook Navigator](https://github.com/johannrichard/obsidian-notebook-navigator)** — Sidebar notebook-style navigation with nested folders, drag-and-drop, and quick note creation.
 * **[Banners Reloaded](https://github.com/johnny091/obsidian-banners-reloaded)** — Maintained fork of Banners with cover images and page icons; recommended over the original (which broke after an update).
 
@@ -292,32 +292,32 @@ Turn your local Markdown vault into a public website, blog, or interactive digit
 
 Tools outside Obsidian that integrate with your vault via URIs, local files, or the Obsidian CLI.
 
-- **[Raycast Obsidian Extension](https://www.raycast.com/marcjulian/obsidian)** `🖥️` `⭐` — Search notes, append to daily notes, capture quick thoughts, and open bookmarks on macOS from Raycast.
-- **[Alfred Obsidian Utilities](https://github.com/chrisgrieser/shimmering-obsidian)** `🖥️` — Comprehensive Alfred workflow for vault search, screenshot capture, and workspace switching.
-- **[Actions for Obsidian](https://actions.work/actions-for-obsidian)** — Deep Apple Shortcuts integration for iOS, iPadOS, and macOS (append/prepend, search, get properties).
-- **[Drafts](https://getdrafts.com/)** — Lightning-fast text capture app on iOS/macOS with native actions to send notes straight into Obsidian vaults.
-- **[Keepfold](https://github.com/alenissacsam-2/keepfold)** `🖥️` — Local MCP server and Windows app that keeps one memory for Claude, Cursor, Codex and Gemini CLI as plain Markdown notes in a folder that opens as an Obsidian vault.
-- **[MoreMoreTools JSON Canvas Viewer](https://moremoretools.com/json-canvas-viewer/)** — Free, zero-upload browser viewer and converter that opens local Obsidian `.canvas` files and exports 1x/2x PNG, standalone vector SVG, or batch ZIPs, backed by an MIT-licensed CLI (`jsoncanvas-to-svg`).
-- **[Nightjar lite](https://github.com/nightjarkit-rgb/nightjar-lite)** `🖥️` — Runs one Claude Code job headless against your vault on Windows and writes a morning brief into today's daily note. MIT; built and maintained by a Claude Code agent.
-- **[Notes Backdrop](https://github.com/william-ricchiuti/notes-backdrop-web)** `🖥️` — Web version that turns your Obsidian vault graph into a live desktop wallpaper with tag-colored clusters and 34 presets for macOS, Windows, and Linux.
-- **[Obsidian Server Stack](https://github.com/Jacob-Stokes/obsidian-server-stack)** — Easy-to-set-up, self-hosted, headless Obsidian server that keeps vaults in sync with your devices through Obsidian Sync, Self-hosted LiveSync or Git, and makes them available to AI tools over MCP.
-- **[PackReady](https://github.com/Foxy9795/packready)** `🖥️` — Check local vaults for missing wiki links, embedded files and Canvas file references before going offline.
-- **[Quick Capture / Fleeting Notes](https://github.com/fleetingnotes/fleeting-notes-flutter)** — Lightweight mobile scratchpad syncing quick ideas directly into Obsidian.
-- **[SQLite Graph Memory](https://github.com/tonydzi/sqlite-graph-memory)** `🖥️` — Local MCP server and CLI that indexes a Markdown vault into SQLite and follows wikilinks to find related notes for Claude Code, Cursor, or Codex.
-- **[Sumi](https://sumi.mikaili.io)** - Native outliner for iOS, iPadOS and macOS that opens an Obsidian vault folder in place and edits its Markdown files directly.
-- **[Syncthing](https://syncthing.net/)** — Free, open-source peer-to-peer file synchronization across Windows, macOS, Linux, and Android.
-- **[Working Copy](https://workingcopyapp.com/)** (iOS) / **[Termux](https://termux.dev/)** (Android) — Run Git-based vault synchronization on mobile devices.
-- **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** — Claude Code skill with 31 commands for running a vault as an AI-first second brain: vault management, thinking tools, scheduled agents, and research imports.
-- **[basemind](https://github.com/Goldziher/basemind)** — Indexes a vault as a queryable code-map: headings become symbols and wikilinks, embeds and tags become a backlink/tag graph searchable from AI agents (MCP) or the CLI.
-- **[Seekstone](https://github.com/shaqmughal/seekstone)** — Filesystem-direct MCP server that reads vault files from disk with no Obsidian app or plugins required.
-- **[Obsidian MCP Server](https://github.com/smith-and-web/obsidian-mcp-server)** — MCP server (SSE) that lets Claude, Cursor and other assistants manage a vault remotely, with 31 tools for note CRUD, tags, search and frontmatter.
-- **[Obsidian Intelligence](https://github.com/GuideThomas/obsidian-intelligence)** — Local-first headless CLI and MCP server with 14 tools for graph analysis, full-text and semantic search over a vault; works with Ollama, OpenAI or Gemini, zero telemetry.
-- **[Sparkkeep](https://github.com/BurlacuAndrei/sparkkeep)** — Self-hosted triage board that ingests links, notes and media, writes action briefs with local AI, and syncs notes to a vault with YAML frontmatter.
-- **[Synkk](https://github.com/tawandajosephmutsena/synkk)** — Self-hosted team vault sync server with a web Markdown editor, graph view and live publishing portal, paired with the `synkk-sync` community plugin.
-- **[Obsidian Theme Designer](https://github.com/XiangyuSu611/obsidian-theme-designer)** — Claude Code skill that walks you through designing a custom theme visually in the browser, with palette and font comparison and light/dark preview, no CSS needed.
-- **[VaultForge](https://github.com/Easonnotsing/VaultForge)** — AI agent skill (Claude Code, Codex, Cursor) that turns PDF/Markdown learning materials into a structured vault with atomic notes, MOCs and wikilinks; English and Chinese.
-- **[GramVault](https://github.com/aleksanderislami03-cell/gramvault)** — Local-first library for saved Instagram content with AI captions and transcripts via Ollama, semantic search, and one-click export to a vault as Markdown with a Dataview-friendly index.
-- **[TopicSplit](https://github.com/andrwspt/topicsplit)** — Free offline tool that splits pasted text into topic segments by meaning, handy for breaking long articles into atomic notes.
+* **[Raycast Obsidian Extension](https://www.raycast.com/marcjulian/obsidian)** `🖥️` `⭐` — Search notes, append to daily notes, capture quick thoughts, and open bookmarks on macOS from Raycast.
+* **[Alfred Obsidian Utilities](https://github.com/chrisgrieser/shimmering-obsidian)** `🖥️` — Comprehensive Alfred workflow for vault search, screenshot capture, and workspace switching.
+* **[Actions for Obsidian](https://actions.work/actions-for-obsidian)** — Deep Apple Shortcuts integration for iOS, iPadOS, and macOS (append/prepend, search, get properties).
+* **[Drafts](https://getdrafts.com/)** — Lightning-fast text capture app on iOS/macOS with native actions to send notes straight into Obsidian vaults.
+* **[Keepfold](https://github.com/alenissacsam-2/keepfold)** `🖥️` — Local MCP server and Windows app that keeps one memory for Claude, Cursor, Codex and Gemini CLI as plain Markdown notes in a folder that opens as an Obsidian vault.
+* **[MoreMoreTools JSON Canvas Viewer](https://moremoretools.com/json-canvas-viewer/)** — Free, zero-upload browser viewer and converter that opens local Obsidian `.canvas` files and exports 1x/2x PNG, standalone vector SVG, or batch ZIPs, backed by an MIT-licensed CLI (`jsoncanvas-to-svg`).
+* **[Nightjar lite](https://github.com/nightjarkit-rgb/nightjar-lite)** `🖥️` — Runs one Claude Code job headless against your vault on Windows and writes a morning brief into today's daily note. MIT; built and maintained by a Claude Code agent.
+* **[Notes Backdrop](https://github.com/william-ricchiuti/notes-backdrop-web)** `🖥️` — Web version that turns your Obsidian vault graph into a live desktop wallpaper with tag-colored clusters and 34 presets for macOS, Windows, and Linux.
+* **[Obsidian Server Stack](https://github.com/Jacob-Stokes/obsidian-server-stack)** — Easy-to-set-up, self-hosted, headless Obsidian server that keeps vaults in sync with your devices through Obsidian Sync, Self-hosted LiveSync or Git, and makes them available to AI tools over MCP.
+* **[PackReady](https://github.com/Foxy9795/packready)** `🖥️` — Check local vaults for missing wiki links, embedded files and Canvas file references before going offline.
+* **[Quick Capture / Fleeting Notes](https://github.com/fleetingnotes/fleeting-notes-flutter)** — Lightweight mobile scratchpad syncing quick ideas directly into Obsidian.
+* **[SQLite Graph Memory](https://github.com/tonydzi/sqlite-graph-memory)** `🖥️` — Local MCP server and CLI that indexes a Markdown vault into SQLite and follows wikilinks to find related notes for Claude Code, Cursor, or Codex.
+* **[Sumi](https://sumi.mikaili.io)** - Native outliner for iOS, iPadOS and macOS that opens an Obsidian vault folder in place and edits its Markdown files directly.
+* **[Syncthing](https://syncthing.net/)** — Free, open-source peer-to-peer file synchronization across Windows, macOS, Linux, and Android.
+* **[Working Copy](https://workingcopyapp.com/)** (iOS) / **[Termux](https://termux.dev/)** (Android) — Run Git-based vault synchronization on mobile devices.
+* **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** — Claude Code skill with 31 commands for running a vault as an AI-first second brain: vault management, thinking tools, scheduled agents, and research imports.
+* **[basemind](https://github.com/Goldziher/basemind)** — Indexes a vault as a queryable code-map: headings become symbols and wikilinks, embeds and tags become a backlink/tag graph searchable from AI agents (MCP) or the CLI.
+* **[Seekstone](https://github.com/shaqmughal/seekstone)** — Filesystem-direct MCP server that reads vault files from disk with no Obsidian app or plugins required.
+* **[Obsidian MCP Server](https://github.com/smith-and-web/obsidian-mcp-server)** — MCP server (SSE) that lets Claude, Cursor and other assistants manage a vault remotely, with 31 tools for note CRUD, tags, search and frontmatter.
+* **[Obsidian Intelligence](https://github.com/GuideThomas/obsidian-intelligence)** — Local-first headless CLI and MCP server with 14 tools for graph analysis, full-text and semantic search over a vault; works with Ollama, OpenAI or Gemini, zero telemetry.
+* **[Sparkkeep](https://github.com/BurlacuAndrei/sparkkeep)** — Self-hosted triage board that ingests links, notes and media, writes action briefs with local AI, and syncs notes to a vault with YAML frontmatter.
+* **[Synkk](https://github.com/tawandajosephmutsena/synkk)** — Self-hosted team vault sync server with a web Markdown editor, graph view and live publishing portal, paired with the `synkk-sync` community plugin.
+* **[Obsidian Theme Designer](https://github.com/XiangyuSu611/obsidian-theme-designer)** — Claude Code skill that walks you through designing a custom theme visually in the browser, with palette and font comparison and light/dark preview, no CSS needed.
+* **[VaultForge](https://github.com/Easonnotsing/VaultForge)** — AI agent skill (Claude Code, Codex, Cursor) that turns PDF/Markdown learning materials into a structured vault with atomic notes, MOCs and wikilinks; English and Chinese.
+* **[GramVault](https://github.com/aleksanderislami03-cell/gramvault)** — Local-first library for saved Instagram content with AI captions and transcripts via Ollama, semantic search, and one-click export to a vault as Markdown with a Dataview-friendly index.
+* **[TopicSplit](https://github.com/andrwspt/topicsplit)** — Free offline tool that splits pasted text into topic segments by meaning, handy for breaking long articles into atomic notes.
 
 ---
 
