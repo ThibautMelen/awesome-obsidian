@@ -307,7 +307,7 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 * **[Sumi](https://sumi.mikaili.io)** - Native outliner for iOS, iPadOS and macOS that opens an Obsidian vault folder in place and edits its Markdown files directly.
 * **[Syncthing](https://syncthing.net/)** — Free, open-source peer-to-peer file synchronization across Windows, macOS, Linux, and Android.
 * **[Working Copy](https://workingcopyapp.com/)** (iOS) / **[Termux](https://termux.dev/)** (Android) — Run Git-based vault synchronization on mobile devices.
-* **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** — Claude Code skill with 31 commands for running a vault as an AI-first second brain: vault management, thinking tools, scheduled agents, and research imports.
+* **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** — Skill with 53 commands for running a vault as an AI-first second brain, for Claude Code, Codex CLI, Gemini CLI, OpenCode and 4 more agent tools: vault management, thinking tools, research, and scheduled agents that maintain the vault.
 * **[basemind](https://github.com/Goldziher/basemind)** — Indexes a vault as a queryable code-map: headings become symbols and wikilinks, embeds and tags become a backlink/tag graph searchable from AI agents (MCP) or the CLI.
 * **[Seekstone](https://github.com/shaqmughal/seekstone)** — Filesystem-direct MCP server that reads vault files from disk with no Obsidian app or plugins required.
 * **[Obsidian MCP Server](https://github.com/smith-and-web/obsidian-mcp-server)** — MCP server (SSE) that lets Claude, Cursor and other assistants manage a vault remotely, with 31 tools for note CRUD, tags, search and frontmatter.
