@@ -334,6 +334,7 @@ Explore ready-made architectures to learn PKM workflows by example.
 * **[SlRvb's MediaDB & Journaling Setups](https://github.com/SlRvb/Obsidian--ITS-Theme)** — Worked examples for tracking movies, games, books, and daily journals.
 * **[Cyanvoxel's Starter Vault](https://github.com/cyanvoxel/obsidian-starter-vault)** — Starter vault with companion CSS snippets for a polished out-of-the-box setup.
 * **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — Starter vault run by AI coding agents (Claude Code, Cursor, Kiro, Gemini CLI, Codex) with 49 skills for braindump capture, daily briefs, weekly reviews, a people CRM, and knowledge consolidation.
+* **[Obsidian Web Clipper Templates for Scientific Articles](https://github.com/js-c137/obsidian-web-clipper-templates)** — Web Clipper templates for 16 academic publishers (Elsevier, Wiley/AGU, Springer, IEEE, AIP, arXiv and more) that save literature notes with uniform properties, full text, LaTeX equations, and references.
 
 ---
 
