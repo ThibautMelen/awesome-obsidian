@@ -4,6 +4,8 @@
 
 **Legend:** `⭐` Essential / Foundational | `🖥️` Desktop Only | `🌐` Official Tool
 
+**Actively maintained.** Last reviewed December 2026. Entries for abandoned or archived projects are flagged or removed, and the list covers newer tooling such as the Obsidian CLI, Bases, Headless Sync and MCP servers. Star or watch the repo to follow additions.
+
 ---
 
 ## Table of Contents
@@ -33,6 +35,7 @@
 * [Starter Vaults & Template Kits](#starter-vaults--template-kits)
 * [Plugin & Theme Development](#plugin--theme-development)
 * [Community & Learning Resources](#community--learning-resources)
+* [Contributing](#contributing)
 
 ---
 
@@ -386,3 +389,9 @@ Resources for building your own Obsidian plugins, themes, and scripts.
 * [**Obsidian Second Brain Manual**](https://wetwarelabs.io/learn/obsidian/second-brain/2027) — Free 14-chapter manual on running a vault as a team's shared record that staff and AI agents both read and write, covering structure, search, sync, team access and safeguards.
 * **[Obsidian Stats](https://www.obsidianstats.com/)** — Searchable analytics directory tracking new plugins, download trends, themes, and release updates.
 * [**YouTube notes to Obsidian**](https://videonotes.dev/youtube-notes-to-obsidian) — Illustrated guide to capturing timestamped YouTube notes with Video Notes, copying Markdown, and pasting it into an Obsidian vault.
+
+---
+
+## Contributing
+
+Spotted a missing, dead or archived entry? Open a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; it takes a minute and keeps the list clean. If this list saved you time, a star helps others find it.
