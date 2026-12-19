@@ -214,6 +214,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Clear Unused Images](https://github.com/ozntel/oz-clear-unused-images-obsidian)** — Scans your vault for orphaned images and attachments no longer linked anywhere.
 * **[Media Extended](https://github.com/PKM-er/media-extended)** — Embed YouTube, Vimeo, and local videos with clickable timestamp links and playback speed controls.
 * **[YouTube Transcript](https://github.com/tubeagentkit/youtube-transcript-obsidian)** — Inserts a YouTube video's transcript at the cursor or creates a new note with source, channel and language properties, with optional clickable timestamps; requires a getyoutubetranscript.com API key.
+* **[NiceScribe](https://github.com/nicescribe/nicescribe-obsidian)** — Transcribe audio files, video recordings, or YouTube links and sync timestamped, speaker-labeled transcripts and AI summaries into your vault via OAuth 2.1 (desktop and mobile; requires a NiceScribe account, 2 hours/month free).
 
 ### Developer & Code Tools
 
