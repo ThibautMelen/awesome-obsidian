@@ -113,6 +113,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Juggl](https://github.com/HEmile/juggl)** — Interactive, expandable local graph workspace designed for visual sensemaking.
 * **[Graph Analysis](https://github.com/SkepticMystic/graph-analysis)** — Discover hidden note connections using similarity algorithms (Co-Citations, Jaccard, Adamic-Adar).
 * **[Smart Random Note](https://github.com/erichalldev/obsidian-smart-random-note)** — Surface random notes filtered by search queries or tags to rediscover forgotten ideas.
+* **[Library](https://github.com/Kigrok/obsidian-library-plugin)** — Track movies, series, books, anime, comics, games and music as notes in a cover-card gallery, with in-app search, episode/chapter tracking, and graph links.
 
 ### Visual Thinking, Canvas & Diagrams
 
@@ -143,6 +144,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Creases](https://github.com/liamcain/obsidian-creases)** — Granular folding commands and fold markers for headings and lists.
 * **[StoryLine](https://github.com/PixeroJan/obsidian-storyline)** — Book-planning workspace with corkboard, timeline, plotlines, and character tracking for long-form fiction. *Caveat: character relationships don't sync bidirectionally, so the cast list has to be maintained by hand.*
 * **[Doubleshift](https://community.obsidian.md/plugins/obsidian-doubleshift)** — Trigger commands by double-pressing a modifier key (e.g. Shift+Shift).
+* **[Tandem Comments](https://github.com/leonpawelzik/obsidian-tandem-comments)** — Google Docs-style comment threads anchored to quoted text and stored in a fenced block at the end of the note, so the prose stays untouched.
 
 
 ### UI, Layout & Navigation
@@ -183,6 +185,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[BulkPublish](https://github.com/azeemkafridi/obsidian-bulkpublish)** — Publish or schedule the current note or a selection to 15 social networks through BulkPublish, with channels set in frontmatter and embedded images uploaded with the post.
 * **[Chat to Markdown for Obsidian](https://github.com/artyomshimanski/obsidian-chat-to-markdown)** — Renders the Claude dashboards and ChatGPT interactive answers that the Chat to Markdown extension saves as HTML inside the note, in a sandboxed frame, and shows the extension's sync markers as short labels in Live Preview.
 * **[Wiro AI](https://github.com/wiroai/Wiro-Obsidian)** — Generates, edits and upscales images, makes video, speech and music, transcribes voice notes, and summarizes, rewrites or translates text with 1,000+ models from the Wiro AI catalog, saving each result in the vault and showing the price before each run (needs a Wiro AI API key).
+* **[Mengram](https://github.com/alibaizhanov/mengram/tree/main/obsidian-plugin)** — Syncs your vault with Mengram's AI memory so notes become searchable knowledge that AI agents can use.
 
 ### Read-It-Later, Citations & Sync
 
@@ -215,6 +218,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 * **[Media Extended](https://github.com/PKM-er/media-extended)** — Embed YouTube, Vimeo, and local videos with clickable timestamp links and playback speed controls.
 * **[YouTube Transcript](https://github.com/tubeagentkit/youtube-transcript-obsidian)** — Inserts a YouTube video's transcript at the cursor or creates a new note with source, channel and language properties, with optional clickable timestamps; requires a getyoutubetranscript.com API key.
 * **[NiceScribe](https://github.com/nicescribe/nicescribe-obsidian)** — Transcribe audio files, video recordings, or YouTube links and sync timestamped, speaker-labeled transcripts and AI summaries into your vault via OAuth 2.1 (desktop and mobile; requires a NiceScribe account, 2 hours/month free).
+* **[Image Upload Toolkit](https://github.com/addozhang/obsidian-image-upload-toolkit)** — Uploads local images to Imgur, GitHub, Cloudflare R2, AWS S3 and other hosts and rewrites the Markdown links; useful when publishing to static sites.
 
 ### Developer & Code Tools
 
@@ -277,6 +281,7 @@ Turn your local Markdown vault into a public website, blog, or interactive digit
 * **[Enveloppe](https://github.com/Enveloppe/obsidian-enveloppe)** — Community plugin that pushes selected notes and attachments directly to a GitHub repository for Hugo, Jekyll, Eleventy, or Astro sites.
 * **[Perlite](https://github.com/secure-77/Perlite)** — Lightweight, self-hosted PHP/Docker web viewer optimized for browsing an Obsidian vault privately or publicly.
 * **[Astro Starlight + Obsidian](https://starlight.astro.build/)** — Popular documentation framework frequently paired with Obsidian vaults via `astro-loader-obsidian`.
+* **[Obsidian Garden](https://github.com/sina-salahshour/obsidian-garden)** — Publishes a vault as a server-rendered website with wikilinks, backlinks, callouts, Mermaid/KaTeX, a note graph and full-text search; per-note and per-folder flags keep drafts hidden.
 
 ---
 
@@ -299,6 +304,17 @@ Tools outside Obsidian that integrate with your vault via URIs, local files, or 
 - **[Sumi](https://sumi.mikaili.io)** - Native outliner for iOS, iPadOS and macOS that opens an Obsidian vault folder in place and edits its Markdown files directly.
 - **[Syncthing](https://syncthing.net/)** — Free, open-source peer-to-peer file synchronization across Windows, macOS, Linux, and Android.
 - **[Working Copy](https://workingcopyapp.com/)** (iOS) / **[Termux](https://termux.dev/)** (Android) — Run Git-based vault synchronization on mobile devices.
+- **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** — Claude Code skill with 31 commands for running a vault as an AI-first second brain: vault management, thinking tools, scheduled agents, and research imports.
+- **[basemind](https://github.com/Goldziher/basemind)** — Indexes a vault as a queryable code-map: headings become symbols and wikilinks, embeds and tags become a backlink/tag graph searchable from AI agents (MCP) or the CLI.
+- **[Seekstone](https://github.com/shaqmughal/seekstone)** — Filesystem-direct MCP server that reads vault files from disk with no Obsidian app or plugins required.
+- **[Obsidian MCP Server](https://github.com/smith-and-web/obsidian-mcp-server)** — MCP server (SSE) that lets Claude, Cursor and other assistants manage a vault remotely, with 31 tools for note CRUD, tags, search and frontmatter.
+- **[Obsidian Intelligence](https://github.com/GuideThomas/obsidian-intelligence)** — Local-first headless CLI and MCP server with 14 tools for graph analysis, full-text and semantic search over a vault; works with Ollama, OpenAI or Gemini, zero telemetry.
+- **[Sparkkeep](https://github.com/BurlacuAndrei/sparkkeep)** — Self-hosted triage board that ingests links, notes and media, writes action briefs with local AI, and syncs notes to a vault with YAML frontmatter.
+- **[Synkk](https://github.com/tawandajosephmutsena/synkk)** — Self-hosted team vault sync server with a web Markdown editor, graph view and live publishing portal, paired with the `synkk-sync` community plugin.
+- **[Obsidian Theme Designer](https://github.com/XiangyuSu611/obsidian-theme-designer)** — Claude Code skill that walks you through designing a custom theme visually in the browser, with palette and font comparison and light/dark preview, no CSS needed.
+- **[VaultForge](https://github.com/Easonnotsing/VaultForge)** — AI agent skill (Claude Code, Codex, Cursor) that turns PDF/Markdown learning materials into a structured vault with atomic notes, MOCs and wikilinks; English and Chinese.
+- **[GramVault](https://github.com/aleksanderislami03-cell/gramvault)** — Local-first library for saved Instagram content with AI captions and transcripts via Ollama, semantic search, and one-click export to a vault as Markdown with a Dataview-friendly index.
+- **[TopicSplit](https://github.com/andrwspt/topicsplit)** — Free offline tool that splits pasted text into topic segments by meaning, handy for breaking long articles into atomic notes.
 
 ---
 
@@ -324,6 +340,10 @@ Migrate existing archives into clean Obsidian-compatible Markdown.
 * **[CleanTranscript (YouTube to Obsidian Markdown)](https://cleantranscript.com/youtube-to-markdown)** — Free, zero-login web tool, MIT CLI (`youtube-transcript-toolkit`), and minimal-permission Chrome/Edge/Firefox extensions (`activeTab` only, zero tracking) that convert public YouTube & Shorts captions into Obsidian Markdown with YAML frontmatter and clickable `[MM:SS](https://youtu.be/ID?t=SEC)` deep links.
 * **[ToMD (tomd.tools)](https://tomd.tools/?utm_source=awesome-obsidian&utm_medium=referral&utm_campaign=directory)** — Converts PDF, Word, Excel, PowerPoint, HTML and scans to Markdown files in the browser, which can be added to an Obsidian vault; files are processed on the device. Free tier; Pro paid.
 * **[FilesToMarkdown](https://filestomarkdown.com/)** — Free, zero-upload browser converter that turns selectable-text PDF, DOCX, and CSV files (and pasted spreadsheet cells) into Obsidian-ready `.md` notes offline with no sign-in; keeps headings, nested lists, multi-column text, and tables intact (does not OCR scanned PDFs), with optional one-time Pro packs for batch cleanup, merging, and RAG `.jsonl` export.
+* **[Shadow Shift](https://github.com/WardLu/shadow-shift)** — Lossless WizNote-to-Obsidian migration that keeps bidirectional links, tags and media.
+* **[mmap-tools](https://github.com/lifehackjohn/mmap-tools)** — Reads, writes and converts MindManager `.mmap` files to Obsidian-compatible Markdown with Tasks syntax; pure Python, zero dependencies.
+* **[Clipper Plus](https://github.com/KkkrisHan/Clipper-Plus)** — Open-source Chrome/Edge extension based on Obsidian Web Clipper, adding local video transcription, optional speaker diarization and template compatibility.
+* **[Page2AI](https://github.com/igorsaevets/page2ai-extension)** — Chrome extension that converts webpages to LLM-ready Markdown with rich YAML frontmatter; runs 100% locally.
 
 ---
 
