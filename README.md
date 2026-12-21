@@ -72,6 +72,7 @@ First-party tools maintained by the Obsidian team that extend the core applicati
 
 * **[Note Refactor](https://github.com/lynchjames/note-refactor-obsidian)** — Extract highlighted text into new notes or split long notes automatically by headings.
 * **[Folder Notes](https://github.com/LostPaul/obsidian-folder-notes)** — Associate an index note with a folder so clicking the folder opens its overview note.
+* **[ID from Title](https://github.com/silidev/obsidian-id-from-title)** — Generate a URL-friendly camelCase `id` in YAML frontmatter from the note title.
 * **[Auto Note Mover](https://github.com/farux/obsidian-auto-note-mover)** — Automatically routes notes into target folders based on tags or title regex rules.
 * **[Metadata Menu](https://github.com/mdelobelle/metadatamenu)** — Define `fileClass` schemas with preset field types, dropdown values, and bulk frontmatter editing.
 * **[Modal Form](https://github.com/danielo515/obsidian-modal-form)** — Build clean popup forms to collect structured metadata before generating a note.
