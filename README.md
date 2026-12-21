@@ -261,6 +261,7 @@ Install via **Settings → Appearance → Themes → Manage**. Many pair with **
 * **[Shimmering Focus](https://github.com/chrisgrieser/shimmering-focus)** — Minimalist, keyboard-centric theme that fades inactive UI chrome while you write.
 * **[Obsidian Nord](https://github.com/insanum/obsidian_nord)** / **[Obsidian Gruvbox](https://github.com/insanum/obsidian_gruvbox)** — Faithful ports of the classic Arctic Nord and warm retro Gruvbox palettes.
 * **[Tokyo Night](https://github.com/tcmmichaelb139/obsidian-tokyo-night)** / **[Dracula Official](https://github.com/dracula/obsidian)** — Developer-favorite dark themes with crisp syntax contrast.
+* **[Transparent](https://github.com/Oczko24/Obsidian-transparent)** — Minimalistic transparent theme with frosted glass blur, True Glass OS opacity, fluid animations, light/dark modes, Style Settings customization, and mobile support.
 
 ---
 
