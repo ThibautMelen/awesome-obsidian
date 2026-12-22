@@ -276,6 +276,7 @@ Drop `.css` files into `.obsidian/snippets/` and enable them in **Settings → A
 * **[ITS Theme Snippets](https://github.com/SlRvb/Obsidian--ITS-Theme/tree/main/Snippets)** — Standalone snippets for Wikipedia infoboxes, Kanban styling, and image adjustments usable outside ITS Theme.
 * **[Minimal Theme CSS Snippets (replete)](https://github.com/replete/obsidian-minimal-theme-css-snippets)** — Enhancements for Minimal cards, dashboards, and properties.
 * **[PDF Export Styling Snippet](https://github.com/teotimepacreau/obsidian-snippet-export-to-pdf)** — Clean print typography and page-break rules when exporting notes to PDF.
+* [**Sprig Scenes**](https://github.com/ariel-hi/obsidian-scene-lines) — Styles Markdown scene breaks with one of six ornaments per note and a plain line for print.
 
 ---
 
