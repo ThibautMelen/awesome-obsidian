@@ -378,6 +378,7 @@ Explore ready-made architectures to learn PKM workflows by example.
 * **[Obsidian Web Clipper Templates for Scientific Articles](https://github.com/js-c137/obsidian-web-clipper-templates)** — Web Clipper templates for 16 academic publishers (Elsevier, Wiley/AGU, Springer, IEEE, AIP, arXiv and more) that save literature notes with uniform properties, full text, LaTeX equations, and references.
 * **[JDAK — Johnny Decimal Agent Kit](https://github.com/kenmazaika/jdak-template)** — MIT-licensed starter Obsidian vault organized with Johnny Decimal folders so an AI agent can navigate, file notes, and extend the structure.
 
+* **[AI Memory Starter](https://github.com/mproro811-byte/ai-memory-starter)** — MIT-licensed plain-Markdown starter vault that acts as shared memory for AI coding agents (Freebuff, Claude Code, Cursor): AGENTS.md rules, memory files (about me, projects, mistakes, decisions), inbox, wikilinked index, and a zero-dependency linter with a Windows launcher.
 ---
 
 ## Plugin & Theme Development
